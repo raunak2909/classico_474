@@ -2,24 +2,140 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class HomePage extends StatelessWidget {
+
+  TextEditingController nameController = TextEditingController();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.black,
       appBar: AppBar(
         backgroundColor: Colors.amber,
         title: Text('Home', style: GoogleFonts.aldrich()),
         foregroundColor: Colors.white,
       ),
-      body: Center(
-        child: CircleAvatar(
-          radius: 50,
-          backgroundImage: AssetImage("assets/images/bg_flutter.jpg")
+      body: Container(
+        width: 300,
+        color: Colors.grey,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Container(
+              padding: EdgeInsets.symmetric(horizontal: 11),
+              width: 100,
+              height: 100,
+              color: Colors.blue,
+              child: Row(
+                children: [
+                CircleAvatar(
+                    radius: 20,
+                    backgroundImage: AssetImage("assets/images/bg_flutter.jpg")
+                ),
+                  SizedBox(
+                    width: 11,
+                  ),
+                  Text('Welcome')
+                ],
+              ),
+            ),
+            Container(
+              width: 100,
+              height: 200,
+              color: Colors.green,
+            ),
+            Container(
+              width: 300,
+              height: 50,
+              color: Colors.orange,
+            ),
+            Container(
+              width: 100,
+              height: 50,
+              color: Colors.red,
+            ),
+          ],
         ),
       ),
     );
   }
 }
+
+///Center(
+//         child: InkWell(
+//           onTap: (){
+//             print("Tapped on flutter logo!!");
+//           },
+//           child: CircleAvatar(
+//             radius: 50,
+//             backgroundImage: AssetImage("assets/images/bg_flutter.jpg")
+//           ),
+//         ),
+//       ),
+//       floatingActionButton: FloatingActionButton(onPressed: (){
+//
+//       }, child: Icon(Icons.add),),
+
+///Center(
+//         child: IconButton(onPressed: (){
+//           /// action to be performed
+//         }, icon: Icon(Icons.add),),
+//       ),
+
+///Padding(
+//         padding: const EdgeInsets.all(11.0),
+//         child: TextField(
+//           controller: nameController,
+//           keyboardType: TextInputType.text,
+//           obscureText: true,
+//           obscuringCharacter: "*",
+//           cursorColor: Colors.black,
+//           //enabled: false,
+//           decoration: InputDecoration(
+//             border: OutlineInputBorder(
+//               borderRadius: BorderRadius.circular(21),
+//               borderSide: BorderSide(
+//                 color: Colors.amber
+//               )
+//             ),
+//             enabledBorder: OutlineInputBorder(
+//                 borderRadius: BorderRadius.circular(21),
+//                 borderSide: BorderSide(
+//                     color: Colors.green,
+//                     width: 1
+//                 )
+//             ),
+//             focusedBorder: OutlineInputBorder(
+//                 borderRadius: BorderRadius.circular(21),
+//                 borderSide: BorderSide(
+//                     color: Colors.amber,
+//                     width: 2
+//                 )
+//             ),
+//             //disabledBorder: ,
+//             //errorBorder: ,
+//             //filled: true,
+//             //fillColor: Colors.black,
+//             labelText: "Name",
+//             hintText: "Enter your name here..",
+//             hintStyle: TextStyle(
+//               color: Colors.black26
+//             ),
+//             prefixIcon: Icon(Icons.account_circle_outlined),
+//             prefixText: "Mr./Mrs. ",
+//             suffixText: "@gmail.com",
+//             suffixIcon: Icon(Icons.visibility_off_outlined),
+//           ),
+//           onChanged: (value){
+//             print(value);
+//           },
+//         ),
+//       )
+
+///Center(
+//         child: CircleAvatar(
+//           radius: 50,
+//           backgroundImage: AssetImage("assets/images/bg_flutter.jpg")
+//         ),
+//       ),
 
 ///ClipOval(
 //         child: Image.network(
